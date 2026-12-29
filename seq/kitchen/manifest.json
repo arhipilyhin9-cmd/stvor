@@ -1,0 +1,58 @@
+{
+ "manifest": {
+  "desktop": {
+   "count": 120,
+   "width": 1600,
+   "height": 900,
+   "pattern": "/stvor/seq/kitchen/desktop/{i}.{ext}",
+   "pad": 4,
+   "formats": [
+    "avif",
+    "webp"
+   ]
+  },
+  "mobile": {
+   "count": 60,
+   "width": 800,
+   "height": 1422,
+   "pattern": "/stvor/seq/kitchen/mobile/{i}.{ext}",
+   "pad": 4,
+   "formats": [
+    "avif",
+    "webp"
+   ]
+  }
+ },
+ "poster": {
+  "avif": "/stvor/seq/kitchen/poster-desktop.avif",
+  "webp": "/stvor/seq/kitchen/poster-desktop.webp",
+  "width": 1600,
+  "height": 900,
+  "mobileAvif": "/stvor/seq/kitchen/poster-mobile.avif",
+  "mobileWebp": "/stvor/seq/kitchen/poster-mobile.webp"
+ },
+ "sizes": {
+  "desktop.crf": 12,
+  "desktop.avif": {
+   "frames": 120,
+   "total_kb": 5621,
+   "avg_kb": 46.8
+  },
+  "desktop.webp": {
+   "frames": 120,
+   "total_kb": 5546,
+   "avg_kb": 46.2
+  },
+  "mobile.crf": 21,
+  "mobile.avif": {
+   "frames": 60,
+   "total_kb": 1197,
+   "avg_kb": 20.0
+  },
+  "mobile.webp": {
+   "frames": 60,
+   "total_kb": 2281,
+   "avg_kb": 38.0
+  }
+ }
+}
